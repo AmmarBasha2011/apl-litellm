@@ -1,0 +1,18 @@
+{
+  "name": "litellm",
+  "version": "1.0.0",
+  "title": "مكتبة litellm للغة APL",
+  "description": "واجهة موحدة للنماذج. كلمات عربية للغة APL تلف حزمة litellm.",
+  "entry": "litellm_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "litellm"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "litellm"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-litellm"
+}
